@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammed Ali KA — Python Full Stack Developer</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+    rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="./style.css" />
+
+</head>
+
+<body >
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+
+  <!-- ═══════════════════════════════════════
+        SIDEBAR
+  ════════════════════════════════════════ -->
+
+  <aside id="sidebar">
+    <div class="profile-img-wrap">
+      <div class="profile-placeholder">M</div>
+    </div>
+    <div class="sidebar-name">Muhammed Ali KA</div>
+    <div class="sidebar-title">Python Full Stack Developer</div>
+    <div class="sidebar-divider"></div>
+
+    <div class="social-links">
+      <a href="https://github.com/muhammed7ali" target="_blank" title="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://linkedin.com/in/muhammedali555" target="_blank" title="LinkedIn">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+      <a href="mailto:alimou608@gmail.com" title="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="tel:+918113963787" title="Phone">
+        <i class="fas fa-phone"></i>
+      </a>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#home" class="active"><i class="fas fa-house"></i> Home</a>
+      <a href="#about"> <i class="fas fa-user"></i> About</a>
+      <a href="#resume"> <i class="fas fa-file-lines"></i> Resume</a>
+      <a href="#portfolio"> <i class="fas fa-grip"></i> Portfolio</a>
+      <a href="#services"> <i class="fas fa-wrench"></i> Services</a>
+      <a href="#contact"> <i class="fas fa-envelope"></i> Contact</a>
+    </nav>
+  </aside>
+
+  <!-- ═══════════════════════════════════════
+       MAIN CONTENT
+  ════════════════════════════════════════ -->
+  <div id="main">
+
+    <!-- Top Nav Bar -->
+    <nav id="topnav">
+      <button id="menu-toggle"><i class="fas fa-bars"></i></button>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#resume">Resume</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- ══════════════════════════════════════
+         SECTION 1 — HOME
+    ═════════════════════════════════════════ -->
+    <section id="home">
+      <p class="home-tagline">Hello, I'm</p>
+      <h1 class="home-name">Muhammed <span>Ali K.A</span></h1>
+      <div class="typed-wrap">
+        I'm a <strong><span id="typed-text"></span></strong>
+      </div>
+      <div class="home-btns">
+        <a href="#contact" class="btn-primary">Contact Me</a>
+        <a href="#portfolio" class="btn-outline">View Work</a>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+    SECTION 2 — ABOUT
+    ═════════════════════════════════════════ -->
+    <section id="about">
+      <p class="section-tag fade-up">Get to Know</p>
+      <h2 class="section-title fade-up">About <span>Me</span></h2>
+      <div class="section-underline fade-up"></div>
+
+      <div class="about-grid">
+        <!-- Photo placeholder — replace "MA" text with <img src="./images/yourphoto.jpg"> -->
+        <div class="about-img-wrap fade-up">MA</div>
+
+        <div class="fade-up">
+          <p class="about-bio">
+            Python Full Stack Developer with hands-on experience in designing, developing, and deploying
+            full-stack web applications using Django. Strong expertise in REST API development, database
+            design with MySQL, responsive frontend development, and Git-based version control.
+            <br><br>
+            Experienced in building data-driven dashboards, implementing business logic, and integrating
+            AI-powered features. Seeking a challenging role to contribute to scalable, secure, and
+            high-performance software solutions.
+          </p>
+
+          <div class="info-grid">
+            <div class="info-item">
+              <span class="info-label">Degree</span>
+              <span class="info-value">BCA — MG UNIVERSITY</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Email</span>
+              <span class="info-value">
+                <a href="mailto:alimou608@gmail.com">alimou608@gmail.com</a>
+              </span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Phone</span>
+              <span class="info-value">+91 8113 963 787</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">City</span>
+              <span class="info-value">Ernakulam, Kerala, India</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">GitHub</span>
+              <span class="info-value">
+                <a href="https://github.com/muhammed7ali" target="_blank">muhammed7ali</a>
+              </span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Availability</span>
+              <span class="info-value" style="color:var(--accent)">Open to Work ✓</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn-primary" style="font-size:0.85rem;padding:11px 24px;">
+            Contact Me
+          </a>
+        </div>
+      </div>
+
+      <!-- Skill Bars -->
+      <div class="skills-section fade-up">
+        <h3
+          style="font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:700;color:var(--text);margin-bottom:28px;">
+          Technical Skills
+        </h3>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <div class="skill-header"><span class="skill-name">Python</span><span class="skill-pct">90%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-w="90"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header"><span class="skill-name">Django</span><span class="skill-pct">85%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-w="85"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header"><span class="skill-name">REST API</span><span class="skill-pct">83%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-w="83"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header"><span class="skill-name">MySQL</span><span class="skill-pct">78%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-w="78"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header"><span class="skill-name">HTML5 / CSS3</span><span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-w="88"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header"><span class="skill-name">Bootstrap</span><span class="skill-pct">75%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-w="75"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header"><span class="skill-name">Git / GitHub</span><span class="skill-pct">82%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-w="82"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header"><span class="skill-name">Data Visualization</span><span
+                class="skill-pct">72%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-w="72"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header"><span class="skill-name">Adobe PowerPoint</span><span class="skill-pct">70%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-w="70"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         SECTION 3 — RESUME
+    ═════════════════════════════════════════ -->
+    <section id="resume">
+      <p class="section-tag fade-up">My Journey</p>
+      <h2 class="section-title fade-up">My <span>Resume</span></h2>
+      <div class="section-underline fade-up"></div>
+
+      <div class="resume-grid">
+        <div class="fade-up">
+          <div class="resume-col-title"><i class="fas fa-graduation-cap"></i> Education</div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-period">2022 – 2025</div>
+              <div class="timeline-role">Bachelor of Computer Applications</div>
+              <div class="timeline-org">Mahatma Gandhi University, Kerala</div>
+              <div class="timeline-desc">
+                Completed BCA with a focus on software development, algorithms, database management,
+                and web technologies. Built a strong foundation in computer science fundamentals.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="fade-up">
+          <div class="resume-col-title"><i class="fas fa-briefcase"></i> Experience</div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-period">June 2025 – Present</div>
+              <div class="timeline-role">Python Full Stack Developer</div>
+              <div class="timeline-org">Luminar Technolab, Kerala</div>
+              <ul class="timeline-desc">
+                <li>Developed full-stack web apps using Django MVC architecture</li>
+                <li>Designed RESTful APIs and integrated frontend with backend</li>
+                <li>Optimized MySQL schemas and ensured data integrity</li>
+                <li>Collaborated in agile cycles, code reviews, and debugging</li>
+                <li>Used Git &amp; GitHub for version control and team collaboration</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mt-4">
+        <!-- resume download link styled as button, using download attribute -->
+        <a href="./images/MUHAMMED_ALI_KA_VISUAL_REFINED_GRID_CV.pdf" download class="btn-primary">
+          <i class="fas fa-download"></i> Download Resume
+        </a>
+      </div>
+
+
+
+      <div class="skills-tags fade-up">
+        <h3 style="font-family:'Syne',sans-serif;font-weight:700;color:var(--text);margin-bottom:18px;">
+          Technologies &amp; Tools
+        </h3>
+        <div class="tags-wrap">
+          <span class="tag">Python</span><span class="tag">Django</span>
+          <span class="tag">REST API</span><span class="tag">HTML5</span>
+          <span class="tag">CSS3</span><span class="tag">Bootstrap</span>
+          <span class="tag">MySQL</span><span class="tag">Git</span>
+          <span class="tag">GitHub</span><span class="tag">MVC Architecture</span>
+          <span class="tag">SDLC</span><span class="tag">Data Visualization</span> <span class="tag">Adobe
+            PowerPoint</span> <span class="tag">Analytics</span><span class="tag">AI Integration</span><span
+            class="tag">UI/UX Design</span><span class="tag">React</span><span class="tag">Figma</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         SECTION 4 — PORTFOLIO
+    ═════════════════════════════════════════ -->
+    <section id="portfolio">
+      <p class="section-tag fade-up">My Work</p>
+      <h2 class="section-title fade-up">My <span>Portfolio</span></h2>
+      <div class="section-underline fade-up"></div>
+
+      <div class="filter-tabs fade-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="webapp">Web App</button>
+        <button class="filter-btn" data-filter="ai">AI-Powered</button>
+        <button class="filter-btn" data-filter="dashboard">Dashboard</button>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card fade-up" data-cat="webapp dashboard ai">
+          <div class="project-thumb">
+            <img src="./images/istockphoto-866004772-612x612.jpg" alt="">
+          </div>
+          <div class="project-body">
+            <div class="project-name">Health Tracker</div>
+            <div class="project-desc">Full-stack Django app to track daily activities, sleep patterns, vitals, habits,
+              and mindfulness routines. Integrated data visualization, analytics, and AI-driven insights for a complete
+              wellness management experience.</div>
+            <div class="project-tags">
+              <span class="project-tag">Django</span>
+              <span class="project-tag">Dashboard</span>
+              <span class="project-tag">Analytics</span>
+              <span class="project-tag">AI</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card fade-up" data-cat="webapp ai">
+          <div class="project-thumb">
+            <img src="./images/dietlence.jpg" alt="">
+          </div>
+          <div class="project-body">
+            <div class="project-name">Diet Lens</div>
+            <div class="project-desc">AI-powered Django web app providing personalized diet recommendations based on
+              user health data. Features BMI/BMR calculation, user authentication, online payments, notifications, and
+              intelligent diet insights.</div>
+            <div class="project-tags">
+              <span class="project-tag">Django</span>
+              <span class="project-tag">AI</span>
+              <span class="project-tag">MySQL</span>
+              <span class="project-tag">REST API</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card fade-up" data-cat="webapp ai">
+          <div class="project-thumb">
+            <img src="./images/man-analyzing-utility-bills-counting-260nw-2570529505.webp" alt="">
+          </div>
+          <div class="project-body">
+            <div class="project-name">Expence Tracker</div>
+            <div class="project-desc">a systematic tool or software used to record, categorize, and monitor financial
+              transactions. By providing a clear picture of where money goes, it helps both individuals and businesses
+              manage budgets, identify saving opportunities, and make informed financial decisions.</div>
+            <div class="project-tags">
+              <span class="project-tag">Django</span>
+              <span class="project-tag">MySQL</span>
+              <span class="project-tag">REST API</span>
+              <span class="project-tag">Dashboard</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         SECTION 5 — SERVICES
+    ═════════════════════════════════════════ -->
+    <section id="services">
+      <p class="section-tag fade-up">What I Offer</p>
+      <h2 class="section-title fade-up">My <span>Services</span></h2>
+      <div class="section-underline fade-up"></div>
+
+      <div class="services-grid">
+        <div class="service-card fade-up">
+          <div class="service-icon"><i class="fas fa-globe"></i></div>
+          <div class="service-name">Full Stack Web Development</div>
+          <div class="service-desc">End-to-end web applications using Django backend and HTML/CSS/Bootstrap for
+            responsive, modern frontends.</div>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon"><i class="fas fa-plug"></i></div>
+          <div class="service-name">REST API Design</div>
+          <div class="service-desc">Design and develop robust RESTful APIs, integrating frontend components with backend
+            services seamlessly.</div>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon"><i class="fas fa-robot"></i></div>
+          <div class="service-name">AI Feature Integration</div>
+          <div class="service-desc">Integrate AI-powered features into web apps — from recommendation engines to
+            intelligent health analytics.</div>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon"><i class="fas fa-database"></i></div>
+          <div class="service-name">Database Design</div>
+          <div class="service-desc">Design optimized MySQL schemas, write efficient queries, and ensure long-term data
+            integrity and performance.</div>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon"><i class="fas fa-chart-bar"></i></div>
+          <div class="service-name">Dashboard &amp; Analytics</div>
+          <div class="service-desc">Build centralized data-driven dashboards with visualizations and analytics to
+            surface business insights.</div>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon"><i class="fas fa-pencil-ruler"></i></div>
+          <div class="service-name">UI/UX Design</div>
+          <div class="service-desc">Create intuitive user interfaces and experiences using Figma and design
+            best practices.</div>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon"><i class="fas fa-file-powerpoint"></i></div>
+          <div class="service-name">Presentation &amp; Slides</div>
+          <div class="service-desc">Design engaging PowerPoint presentations and templates for pitches, talks, and
+            reports.</div>
+        </div>
+        <!-- <div class="service-card fade-up">
+          <div class="service-icon"><i class="fas fa-pen-nib"></i></div>
+          <div class="service-name">Content Writing</div>
+          <div class="service-desc">Craft persuasive, SEO-friendly copy for websites, proposals, and marketing materials.</div>
+        </div> -->
+        <div class="service-card fade-up">
+          <div class="service-icon"><i class="fas fa-code-branch"></i></div>
+          <div class="service-name">Version Control &amp; DevOps</div>
+          <div class="service-desc">Manage codebases with Git and GitHub, following best practices in agile
+            collaboration and deployment.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         SECTION 6 — CONTACT
+    ═════════════════════════════════════════ -->
+    <section id="contact">
+      <p class="section-tag fade-up">Get In Touch</p>
+      <h2 class="section-title fade-up">Contact <span>Me</span></h2>
+      <div class="section-underline fade-up"></div>
+
+      <div class="contact-grid">
+        <div class="contact-info-cards fade-up">
+          <div class="contact-card">
+            <div class="contact-card-icon"><i class="fas fa-location-dot"></i></div>
+            <div>
+              <div class="contact-card-label">Location</div>
+              <div class="contact-card-val">Ernakulam, Kerala, India</div>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <div class="contact-card-label">Email</div>
+              <div class="contact-card-val"><a href="mailto:alimou608@gmail.com">alimou608@gmail.com</a></div>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <div class="contact-card-label">Phone</div>
+              <div class="contact-card-val">+91 8113 963 787</div>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <div class="contact-card-label">GitHub</div>
+              <div class="contact-card-val"><a href="https://github.com/muhammed7ali"
+                  target="_blank">github.com/muhammed7ali</a></div>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <div class="contact-card-label">LinkedIn</div>
+              <div class="contact-card-val"><a href="https://linkedin.com/in/muhammedali555"
+                  target="_blank">muhammedali555</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form fade-up">
+          <!-- form IDs/names updated for EmailJS -->
+          <form id="contact-form" action="#" method="post">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="from_name" placeholder="Elon Musk" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="from_email" placeholder="elonmusk@gmail.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="Job enquiry / Collaboration" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" placeholder="Tell me more" required></textarea>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn-primary">Send Message</button>
+            </div>
+          </form>
+        </div>
+
+
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 <span>Muhammed Ali KA</span> — Python Full Stack Developer · Ernakulam, Kerala</p>
+    </footer>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       JAVASCRIPT
+  ════════════════════════════════════════ -->
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  <script>
+    /* Typed animation */
+    const roles = ['Python Developer', 'Django Developer', 'Full Stack Developer', 'REST API Engineer'];
+    let ri = 0, ci = 0, deleting = false;
+    const typedEl = document.getElementById('typed-text');
+    function type() {
+      const word = roles[ri];
+      if (!deleting) {
+        typedEl.textContent = word.slice(0, ++ci);
+        if (ci === word.length) { deleting = true; setTimeout(type, 1400); return; }
+      } else {
+        typedEl.textContent = word.slice(0, --ci);
+        if (ci === 0) { deleting = false; ri = (ri + 1) % roles.length; }
+      }
+      setTimeout(type, deleting ? 55 : 90);
+    }
+    type();
+
+    /* Fade-up + skill bars */
+    const fadeEls = document.querySelectorAll('.fade-up');
+    const skillFills = document.querySelectorAll('.skill-fill');
+    let skillsAnimated = false;
+
+    const fadeObserver = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          if (e.target.closest('#about') && !skillsAnimated) {
+            skillsAnimated = true;
+            skillFills.forEach(f => { f.style.width = f.dataset.w + '%'; });
+          }
+        }
+      });
+    }, { threshold: 0.12 });
+    fadeEls.forEach(el => fadeObserver.observe(el));
+
+    /* Scroll spy */
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('.sidebar-nav a');
+    const spyObserver = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          const id = e.target.id;
+          navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    sections.forEach(s => spyObserver.observe(s));
+
+    /* Mobile menu */
+    document.getElementById('menu-toggle').addEventListener('click', () => {
+      document.getElementById('sidebar').classList.toggle('open');
+    });
+
+    /* Portfolio filter */
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        document.querySelectorAll('.project-card').forEach(card => {
+          card.style.display = (f === 'all' || (card.dataset.cat || '').includes(f)) ? 'block' : 'none';
+        });
+      });
+    });
+
+    /* make service cards stay highlighted when clicked */
+    document.querySelectorAll('.service-card').forEach(card => {
+      card.addEventListener('click', () => {
+        card.classList.toggle('selected');
+      });
+    });
+
+    /* tags in technologies list get a selected hover effect */
+    document.querySelectorAll('.tag').forEach(tag => {
+      tag.addEventListener('click', () => {
+        tag.classList.toggle('selected');
+      });
+    });
+
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+  <script>
+
+  const cursor = document.getElementById('cursor');
+  const ring = document.getElementById('cursor-ring');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    cursor.style.left = mx + 'px';
+    cursor.style.top = my + 'px';
+  });
+
+  (function animRing() {
+    rx += (mx - rx) * 0.12;
+    ry += (my - ry) * 0.12;
+    ring.style.left = rx + 'px';
+    ring.style.top = ry + 'px';
+    requestAnimationFrame(animRing);
+  })();
+
+  document.querySelectorAll('a, button, .project-card, .exp-card, .edu-card, .cert-card, .soft-tag').forEach(el => {
+    el.addEventListener('mouseenter', () => { cursor.classList.add('hover'); ring.classList.add('hover'); });
+    el.addEventListener('mouseleave', () => { cursor.classList.remove('hover'); ring.classList.remove('hover'); });
+  });
+
+  const accentBox = document.getElementById('accentBox');
+  document.addEventListener('mousemove', e => {
+    if (!accentBox) return;
+    accentBox.style.transform = `translate(${(e.clientX/window.innerWidth-0.5)*10}px, ${(e.clientY/window.innerHeight-0.5)*10}px)`;
+  });
+
+
+
+
+    (function () {
+      emailjs.init("ctmcuEExz0PO6JnFI");
+    })();
+
+    document.getElementById("contact-form")
+      .addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        emailjs.sendForm(
+          "service_duhmq8m",
+          "template_pkim6rf",
+          this
+        ).then(function () {
+
+          alert("Message sent successfully!");
+
+        }, function (error) {
+
+          alert("Failed to send message");
+
+        });
+
+      });
+
+  </script>
+  
+
+</body>
+
+</html>
